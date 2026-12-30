@@ -10,59 +10,61 @@
         <h1>Forms</h1>
     </section>
 
-    <section>
-        <form action="form">
+    <section id="form">
+        <form action="welcomePage.html" target="_blank">
            <fieldset>
-            <legend>Enter your Basic Information</legend>
+            <legend>Enter your basic information</legend>
+
+            <br>
 
             <label for="name">Full Name : </label>
-            <input id="name" type="text" placeholder="Enter your Name">
+            <input id="name" type="text" placeholder="Enter your Name" required>
 
             <br> <br>
 
             <label for="email">Email : </label>
-            <input id="email" type="email" placeholder="Enter your Email">
+            <input id="email" type="email" placeholder="Enter your Email"  required>
 
             <br> <br>
 
             <label for="password">Password : </label>
-            <input id="password" type="password" placeholder="Enter your Password">
+            <input id="password" type="password" placeholder="Enter your Password" required>
 
             <br> <br>
-            <label for="age">Are you 18+ : </label>
-            <input id="age" type="checkbox">
+            <label for="age">Are you 18+? : </label>
+            <input id="age" type="checkbox" required>
 
             <br> <br>
 
             <label for="phno">Enter your Phone Number : </label>
-            <input id="phno" type="tel" placeholder="Enter your Phone Number">
+            <input id="phno" type="tel" placeholder="Enter your Phone Number" min="0" max="9999999999" required>
 
             <br> <br>
 
-            <label for="gender">Gender : </label>
+            <label for="male">Gender : </label>
 
-            <label for="gender">Male</label>
-            <input id="gender" type="radio">
+            <label for="male">Male</label>
+            <input id="male" type="radio" name="gender" required>
 
             &nbsp;
 
-            <label for="gender">Female</label>
-            <input id="gender" type="radio">
+            <label for="female">Female</label>
+            <input id="female" type="radio" name="gender" required>
 
             <br> <br>
 
             <label for="birth">Enter your DOB : </label>
-            <input id="birth" type="date">
+            <input id="birth" type="date" required>
 
             <br> <br>
 
-            <label for="photo">Upload your Photo : </label>
-            <input id="photo" type="file"> 
+            <label for="photo">Upload your photo : </label>
+            <input id="photo" type="file" required> 
 
             <br> <br>
 
-            <label for="city">Select your City : </label>
-            <select name="city" id="city">
+            <label for="city">Select your city : </label>
+            <select name="city" id="city" required>
                 <option value="">-- Choose your city --</option>
                 <option value="">Delhi</option>
                 <option value="">Mumbai</option>
@@ -74,7 +76,7 @@
 
             <br> <br>
 
-            <button>Submit Form</button>
+            <button type="submit">Submit Form</button>
 
            </fieldset>
         </form>
