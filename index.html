@@ -11,22 +11,71 @@
     </section>
 
     <section>
-        <form action="">
+        <form action="form">
            <fieldset>
             <legend>Enter your Basic Information</legend>
 
-            <label for="name">Full Name: </label>
-            <input type="text" placeholder="Enter your Name">
+            <label for="name">Full Name : </label>
+            <input id="name" type="text" placeholder="Enter your Name">
 
             <br> <br>
 
-            <label for="email">Email: </label>
-            <input type="email" placeholder="Enter your Email">
+            <label for="email">Email : </label>
+            <input id="email" type="email" placeholder="Enter your Email">
 
             <br> <br>
 
-            <label for="password">Password: </label>
-            <input type="password" placeholder="Enter your Password">
+            <label for="password">Password : </label>
+            <input id="password" type="password" placeholder="Enter your Password">
+
+            <br> <br>
+            <label for="age">Are you 18+ : </label>
+            <input id="age" type="checkbox">
+
+            <br> <br>
+
+            <label for="phno">Enter your Phone Number : </label>
+            <input id="phno" type="tel" placeholder="Enter your Phone Number">
+
+            <br> <br>
+
+            <label for="gender">Gender : </label>
+
+            <label for="gender">Male</label>
+            <input id="gender" type="radio">
+
+            &nbsp;
+
+            <label for="gender">Female</label>
+            <input id="gender" type="radio">
+
+            <br> <br>
+
+            <label for="birth">Enter your DOB : </label>
+            <input id="birth" type="date">
+
+            <br> <br>
+
+            <label for="photo">Upload your Photo : </label>
+            <input id="photo" type="file"> 
+
+            <br> <br>
+
+            <label for="city">Select your City : </label>
+            <select name="city" id="city">
+                <option value="">-- Choose your city --</option>
+                <option value="">Delhi</option>
+                <option value="">Mumbai</option>
+                <option value="">Chennai</option>
+                <option value="">Banglore</option>
+                <option value="">Hyderabad</option>
+                <option value="">Pune</option>
+            </select>
+
+            <br> <br>
+
+            <button>Submit Form</button>
+
            </fieldset>
         </form>
     </section>
